@@ -13,7 +13,7 @@ with DAG(
 ):
     DockerOperator(
         task_id="run_job",
-        image='ghcr.io/efrei-m2-kraken-bill-carel-hatim/kraken-bootstrap:bec785a54b93befa9fc41852ccce7b8dc551cfcc@sha256:8dd6f0bb6cdb81676078e2995ecc85f74f2304846c66df16298aefc224370e7d',
+        image='ghcr.io/efrei-m2-kraken-bill-carel-hatim/kraken-bootstrap:bec785a54b93befa9fc41852ccce7b8dc551cfcc@sha256:acb89b50b3c187dc2b9acc109b2d690ebde1eecdfb26d7ff85ced663ea52c23d',
         execution_timeout=timedelta(minutes=30),
         mount_tmp_dir=False,
         auto_remove="success",
